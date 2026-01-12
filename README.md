@@ -26,6 +26,23 @@ Queries the connected Lisp image to classify symbols and applies semantic highli
 (require 'sly-highlight)
 ```
 
+### Doom Emacs
+
+Add to `~/.doom.d/packages.el`:
+
+```elisp
+(package! sly-highlight :recipe (:host github :repo "ralii/sly-highlight"))
+```
+
+Add to `~/.doom.d/config.el`:
+
+```elisp
+(use-package! sly-highlight
+  :hook (sly-mode . sly-highlight-buffer-symbols))
+```
+
+Then run `doom sync`.
+
 ### Manual
 
 Clone the repository and add to your load path:
